@@ -14,29 +14,29 @@
 | Contest | Track | Cash Prize | Live $/entrant | Deadline (UTC) | No-Code |
 | :--- | :--- | ---: | :--- | :---: | :---: |
 | [AI Film Award 2027 (1 Billion Summit)](https://aibountyradar.com/contest/1-billion-summit-ai-film-award-2027) | AI Video | $1,000,000 (Winner Takes All) | Unlisted (AI Short Film) | 2026-12-05 | Yes |
-| [Google - Agent Harness on Physical-Engineering's Last Exam](https://aibountyradar.com/contest/google-agent-harness-on-physical-engineerings-last-exam) | ML & Data | $400,000 | **$3,279/entrant** (122 · LOW) | 2027-01-05 | No |
+| [Google - Agent Harness on Physical-Engineering's Last Exam](https://aibountyradar.com/contest/google-agent-harness-on-physical-engineerings-last-exam) | ML & Data | $400,000 | **$3,200/entrant** (125 · LOW) | 2027-01-05 | No |
 | [Chroma Awards Season 2: AI Film & Media](https://aibountyradar.com/contest/elevenlabs-chroma-awards-season-2) | AI Video | $311,250 | Unlisted (Film & Media) | 2027-01-08 | Yes |
 | [ElevenCreative: The Year of More Video Competition](https://aibountyradar.com/contest/the-year-of-more) | AI Video | $200,000 | Unlisted (No-Code Friendly) | 2026-12-01 | Yes |
-| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://aibountyradar.com/contest/google-quantum-ai-verifiable-quantum-circuit-compilation) | ML & Data | $150,000 | $39/entrant (3,894 · MEDIUM) | 2027-01-20 | No |
-| [Codegeist 2026](https://aibountyradar.com/contest/atlassian-codegeist-2026) | Dev / Hackathon | $120,000 | $20/entrant (6,010 · MEDIUM) | 2026-12-22 | No |
-| [Kiroween 2026](https://aibountyradar.com/contest/aws-kiroween-2026) | Dev / Hackathon | $100,000 | $5/entrant (20,143 · HIGH) | 2026-12-04 | No |
-| [NFL Big Data Bowl 2027](https://aibountyradar.com/contest/nfl-big-data-bowl-2027) | ML & Data | $100,000 | **$128/entrant** (783 · LOW) | 2027-01-06 | No |
-| [Google - The Gemma 4 Developer Agent Competition](https://aibountyradar.com/contest/google-the-gemma-4-developer-agent-competition) | ML & Data | $75,000 | $11/entrant (7,040 · HIGH) | 2026-12-02 | No |
-| [AWS MSP AI Hackathon](https://aibountyradar.com/contest/aws-msp-ai-hackathon-2026) | Dev / Hackathon | $64,000 | **$106/entrant** (602 · LOW) | 2026-12-11 | No |
-| [Enveda CASMI 2026 - Molecule ID From Mass Spectra](https://aibountyradar.com/contest/enveda-casmi-2026-molecule-id-from-mass-spectra) | ML & Data | $50,000 | $8/entrant (6,240 · HIGH) | 2026-12-14 | No |
-| [QNX Global Hackathon](https://aibountyradar.com/contest/qnx-global-hackathon) | Dev / Hackathon | $50,000 | $18/entrant (2,846 · MEDIUM) | 2026-12-15 | No |
-| [Name That LLM](https://aibountyradar.com/contest/name-that-llm) | ML & Data | $50,000 | $7/entrant (7,374 · HIGH) | 2027-01-14 | No |
-| [Santa 2026 - The Elf Calculator](https://aibountyradar.com/contest/santa-2026-the-elf-calculator) | ML & Data | $50,000 | $14/entrant (3,556 · HIGH) | 2027-01-28 | No |
-| [Generalist Gaming Agent](https://aibountyradar.com/contest/generalist-gaming-agent) | ML & Data | $50,000 | **$78/entrant** (641 · LOW) | 2027-03-01 | No |
-| [Squares in Squares Optimization](https://aibountyradar.com/contest/kaggle-squares-in-squares-2027) | ML & Data | $50,000 | $19/entrant (2,588 · MEDIUM) | 2027-07-18 | No |
+| [Google Quantum AI - Verifiable Quantum Circuit Compilation](https://aibountyradar.com/contest/google-quantum-ai-verifiable-quantum-circuit-compilation) | ML & Data | $150,000 | $38/entrant (3,926 · MEDIUM) | 2027-01-20 | No |
+| [Codegeist 2026](https://aibountyradar.com/contest/atlassian-codegeist-2026) | Dev / Hackathon | $120,000 | $20/entrant (6,112 · MEDIUM) | 2026-12-22 | No |
+| [Kiroween 2026](https://aibountyradar.com/contest/aws-kiroween-2026) | Dev / Hackathon | $100,000 | $5/entrant (20,293 · HIGH) | 2026-12-04 | No |
+| [NFL Big Data Bowl 2027](https://aibountyradar.com/contest/nfl-big-data-bowl-2027) | ML & Data | $100,000 | **$127/entrant** (790 · LOW) | 2027-01-06 | No |
+| [Google - The Gemma 4 Developer Agent Competition](https://aibountyradar.com/contest/google-the-gemma-4-developer-agent-competition) | ML & Data | $75,000 | $11/entrant (7,059 · HIGH) | 2026-12-02 | No |
+| [AWS MSP AI Hackathon](https://aibountyradar.com/contest/aws-msp-ai-hackathon-2026) | Dev / Hackathon | $64,000 | **$106/entrant** (603 · LOW) | 2026-12-11 | No |
+| [Enveda CASMI 2026 - Molecule ID From Mass Spectra](https://aibountyradar.com/contest/enveda-casmi-2026-molecule-id-from-mass-spectra) | ML & Data | $50,000 | $8/entrant (6,272 · HIGH) | 2026-12-14 | No |
+| [QNX Global Hackathon](https://aibountyradar.com/contest/qnx-global-hackathon) | Dev / Hackathon | $50,000 | $17/entrant (2,882 · MEDIUM) | 2026-12-15 | No |
+| [Name That LLM](https://aibountyradar.com/contest/name-that-llm) | ML & Data | $50,000 | $7/entrant (7,406 · HIGH) | 2027-01-14 | No |
+| [Santa 2026 - The Elf Calculator](https://aibountyradar.com/contest/santa-2026-the-elf-calculator) | ML & Data | $50,000 | $14/entrant (3,608 · HIGH) | 2027-01-28 | No |
+| [Generalist Gaming Agent](https://aibountyradar.com/contest/generalist-gaming-agent) | ML & Data | $50,000 | **$75/entrant** (666 · LOW) | 2027-03-01 | No |
+| [Squares in Squares Optimization](https://aibountyradar.com/contest/kaggle-squares-in-squares-2027) | ML & Data | $50,000 | $19/entrant (2,600 · MEDIUM) | 2027-07-18 | No |
 | [NeurIPS Smart Buildings Challenge](https://aibountyradar.com/contest/kaggle-neurips-smart-buildings-2026) | ML & Data | $40,000 | $18/entrant (2,246 · MEDIUM) | 2027-01-15 | No |
-| [#BuildHybridAI 2026](https://aibountyradar.com/contest/google-build-hybrid-ai-2026) | Dev / Hackathon | $30,000 | $5/entrant (6,094 · HIGH) | 2026-11-30 | No |
-| [Deck the Pixels: Holiday Sweater & Card Challenge](https://aibountyradar.com/contest/deck-the-pixels-google-adobe-2026) | Design | $25,000 ($8,000 1st) | $10/entrant (2,580 · HIGH) | 2026-12-07 | Yes |
-| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://aibountyradar.com/contest/cloud9-jetbrains-hackathon-2027) | Dev / Hackathon | $25,000 | $17/entrant (1,495 · MEDIUM) | 2027-01-12 | No |
-| [Open Agentic Web Challenge](https://aibountyradar.com/contest/open-agentic-web-challenge-2027) | Dev / Hackathon | $10,000 | $4/entrant (2,488 · HIGH) | 2027-01-11 | No |
-| [Dis-Chem Product Data Enrichment Challenge](https://aibountyradar.com/contest/dischem-product-data-entichment-challenge) | ML & Data | $5,000 | $8/entrant (614 · HIGH) | 2026-12-13 | No |
+| [#BuildHybridAI 2026](https://aibountyradar.com/contest/google-build-hybrid-ai-2026) | Dev / Hackathon | $30,000 | $5/entrant (6,187 · HIGH) | 2026-11-30 | No |
+| [Deck the Pixels: Holiday Sweater & Card Challenge](https://aibountyradar.com/contest/deck-the-pixels-google-adobe-2026) | Design | $25,000 ($8,000 1st) | $10/entrant (2,629 · HIGH) | 2026-12-07 | Yes |
+| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://aibountyradar.com/contest/cloud9-jetbrains-hackathon-2027) | Dev / Hackathon | $25,000 | $17/entrant (1,512 · MEDIUM) | 2027-01-12 | No |
+| [Open Agentic Web Challenge](https://aibountyradar.com/contest/open-agentic-web-challenge-2027) | Dev / Hackathon | $10,000 | $4/entrant (2,531 · HIGH) | 2027-01-11 | No |
+| [Dis-Chem Product Data Enrichment Challenge](https://aibountyradar.com/contest/dischem-product-data-entichment-challenge) | ML & Data | $5,000 | $8/entrant (625 · HIGH) | 2026-12-13 | No |
 | [Hollywood AI Short Film Awards 2027](https://aibountyradar.com/contest/hollywood-ai-short-film-awards-2027) | AI Video | $2,750 | Unlisted (AI Short Film) | 2027-01-12 | Yes |
-| [HOTOSM African Highway Segmentation Challenge](https://aibountyradar.com/contest/hotosm-african-highway-segmentation) | ML & Data | $2,500 | $5/entrant (512 · HIGH) | 2026-12-13 | No |
+| [HOTOSM African Highway Segmentation Challenge](https://aibountyradar.com/contest/hotosm-african-highway-segmentation) | ML & Data | $2,500 | $5/entrant (524 · HIGH) | 2026-12-13 | No |
 | [Global AI Music Video Awards 2027](https://aibountyradar.com/contest/global-ai-music-video-awards-2027) | AI Video | $1,000 | Unlisted (AI Music Video) | 2027-01-01 | Yes |
 
 ## Verification & Inclusion Rules
