@@ -2,7 +2,7 @@
 
 > Live, verified directory of active AI & ML competitions paying **$500+ USD in real cash** (strictly excluding cloud-credit-only giveaways, swag, equity-only programs, and Web3/crypto bounties).
 
-**Live Snapshot (Verified 2026-12-02):** **48** open contests · **$6,080,099+ USD** combined cash pools · **9** low-competition picks ($50+ per entrant or team)
+**Live Snapshot (Verified 2026-12-02):** **49** open contests · **$6,081,899+ USD** combined cash pools · **9** low-competition picks ($50+ per entrant or team)
 
 - **Interactive Directory & Filters**: [https://aibountyradar.com](https://aibountyradar.com)
 - **Low-Competition Leaderboard**: [https://aibountyradar.com/category/low-competition](https://aibountyradar.com/category/low-competition)
@@ -57,6 +57,7 @@
 | [Hollywood AI Short Film Awards 2027](https://aibountyradar.com/contest/hollywood-ai-short-film-awards-2027) | AI Video | $2,750 | Unlisted (AI Short Film) | 2027-01-12 | Yes |
 | [Learn AR with SPECS](https://aibountyradar.com/contest/learn-ar-with-specs) | Dev / Hackathon | $2,500 | $3/entrant (784 registrations · HIGH) | 2026-12-07 | No |
 | [HOTOSM African Highway Segmentation Challenge](https://aibountyradar.com/contest/hotosm-african-highway-segmentation) | ML & Data | $2,500 | $4/entrant (600 registrations · HIGH) | 2026-12-13 | No |
+| [AfriGuard Shared Task](https://aibountyradar.com/contest/afriguard-shared-task) | ML & Data | $1,800 | $32/entrant (56 registrations · MEDIUM) | 2027-01-05 | No |
 | [AI Agents for Founders Challenge — HETIC 2026](https://aibountyradar.com/contest/hetic-ai-agents-for-founders-2026) · Higher-education students (teams of 2–4) | Dev / Hackathon | €1,000 · Paid in EUR | $2/entrant (679 registrations · HIGH) | 2026-12-18 | Yes |
 | [Global AI Music Video Awards 2027](https://aibountyradar.com/contest/global-ai-music-video-awards-2027) | AI Video | $1,000 | Unlisted (AI Music Video) | 2027-01-01 | Yes |
 | [GenHacks 2026](https://aibountyradar.com/contest/genhacks-2026) · Students age 13+, global | Dev / Hackathon | CA$1,050 · Paid in CAD | $1/entrant (984 registrations · HIGH) | 2026-12-26 | No |
