@@ -2,7 +2,7 @@
 
 > Live, verified directory of active AI & ML competitions paying **$500+ USD in real cash** (strictly excluding cloud-credit-only giveaways, swag, equity-only programs, and Web3/crypto bounties).
 
-**Live Snapshot (Verified 2026-12-01):** **46** open contests · **$6,047,599+ USD** combined cash pools · **9** low-competition picks ($50+ per entrant or team)
+**Live Snapshot (Verified 2026-12-02):** **48** open contests · **$6,080,099+ USD** combined cash pools · **10** low-competition picks ($50+ per entrant or team)
 
 - **Interactive Directory & Filters**: [https://aibountyradar.com](https://aibountyradar.com)
 - **Low-Competition Leaderboard**: [https://aibountyradar.com/category/low-competition](https://aibountyradar.com/category/low-competition)
@@ -40,6 +40,7 @@
 | [NeurIPS Smart Buildings Challenge](https://aibountyradar.com/contest/kaggle-neurips-smart-buildings-2026) | ML & Data | $40,000 | $18/team (2,246 teams · MEDIUM) | 2027-01-15 | No |
 | [Runway AI Festival 2027 — Design, Gaming, Advertising & Fashion Tracks](https://aibountyradar.com/contest/runway-ai-festival-2027-design-tracks) · Global 18+ (sanctioned regions excluded) | Design | $40,000 | Unlisted (No-Code Friendly) | 2027-04-05 | Yes |
 | [Reddit's Game of the Day Hackathon](https://aibountyradar.com/contest/reddits-game-of-the-day-hackathon-2026) · Global 18+ (standard Devpost exclusions) | Dev / Hackathon | $35,000 | $9/entrant (3,746 registrations · HIGH) | 2026-12-09 | No |
+| [Twilio Voice AI Hackathon](https://aibountyradar.com/contest/twilio-voice-ai-hackathon) | Dev / Hackathon | $30,000 | **$105/entrant** (287 registrations · LOW) | 2027-01-25 | No |
 | [Deck the Pixels: Holiday Sweater & Card Challenge](https://aibountyradar.com/contest/deck-the-pixels-google-adobe-2026) | Design | $25,000 ($8,000 1st) | $8/entrant (3,001 registrations · HIGH) | 2026-12-07 | Yes |
 | [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://aibountyradar.com/contest/cloud9-jetbrains-hackathon-2027) | Dev / Hackathon | $25,000 | $14/entrant (1,797 registrations · HIGH) | 2027-01-12 | No |
 | [TelcoRetrieve Challenge: Unlocking Telco Knowledge](https://aibountyradar.com/contest/zindi-gsma-telcoretrieve-challenge-2027) | ML & Data | €20,000 · Paid in EUR | $30/entrant (733 registrations · MEDIUM) | 2027-01-13 | No |
@@ -54,6 +55,7 @@
 | [EdenSpark Game Jam #5](https://aibountyradar.com/contest/edenspark-game-jam-5) · Global 18+ (teams 1–10; EdenSpark Launcher required) | Dev / Hackathon | $5,000 | **$417/entrant** (12 registrations · LOW) | 2027-01-04 | No |
 | [HackOut! 2027](https://aibountyradar.com/contest/hackout-2027) · High school students grades 9–12 (ages 13–18), global | Dev / Hackathon | $3,000 | $18/entrant (171 registrations · MEDIUM) | 2027-02-01 | No |
 | [Hollywood AI Short Film Awards 2027](https://aibountyradar.com/contest/hollywood-ai-short-film-awards-2027) | AI Video | $2,750 | Unlisted (AI Short Film) | 2027-01-12 | Yes |
+| [Learn AR with SPECS](https://aibountyradar.com/contest/learn-ar-with-specs) | Dev / Hackathon | $2,500 | $3/entrant (781 registrations · HIGH) | 2026-12-07 | No |
 | [HOTOSM African Highway Segmentation Challenge](https://aibountyradar.com/contest/hotosm-african-highway-segmentation) | ML & Data | $2,500 | $4/entrant (589 registrations · HIGH) | 2026-12-13 | No |
 | [AI Agents for Founders Challenge — HETIC 2026](https://aibountyradar.com/contest/hetic-ai-agents-for-founders-2026) · Higher-education students (teams of 2–4) | Dev / Hackathon | €1,000 · Paid in EUR | $2/entrant (668 registrations · HIGH) | 2026-12-18 | Yes |
 | [Global AI Music Video Awards 2027](https://aibountyradar.com/contest/global-ai-music-video-awards-2027) | AI Video | $1,000 | Unlisted (AI Music Video) | 2027-01-01 | Yes |
